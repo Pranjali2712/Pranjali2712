@@ -19,7 +19,7 @@ Currently, I’m expanding my skills in **Azure Data (DP-900)** and **AI Analyti
 
 ## 🚀 Featured Projects  
 
-### 🔹 [Amazon Sales Data Analysis – Snowflake & Power BI](https://github.com/Pranjali2712/Amazon-Sales-Analysis-Snowflake)
+### 🔹 [Amazon Sales Data Analysis – Snowflake & Power BI](https://github.com/Pranjali2712/Amazon-Sales-Analysis)
 > End-to-end data project using Snowflake as the cloud warehouse and Power BI for visualization.  
 > - Created and loaded 13 tables (12 monthly + 1 consolidated)  
 > - Optimized queries using CTEs and JOINS  
@@ -28,7 +28,7 @@ Currently, I’m expanding my skills in **Azure Data (DP-900)** and **AI Analyti
 
 ---
 
-### 🔹 [Airplane Crashes Dashboard – Power BI](https://github.com/Pranjali2712/Airplane-Crashes-Dashboard)
+### 🔹 [Airplane Crashes Dashboard – Power BI](https://github.com/Pranjali2712/Plane-crash-Fatality-Analysis)
 > Built an interactive dashboard using Power BI analyzing aviation accident trends since 1908.  
 > Features: Filters, KPIs, fatality rates, and custom visuals.
 
